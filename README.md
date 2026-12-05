@@ -1,7 +1,8 @@
-# c-programming-lab-sem1
+# C-programming-lab-sem1
 Programs coded in C language in college lab
 
 ## List of practicals 
-1. Write a C program to print Hello World
+1. [Write a C program to print Hello World]
+   program1.c
 2. Write a C program to print basic details
 3. Write a C program to find sum , difference , product , quotient and modulus of two numbers 
