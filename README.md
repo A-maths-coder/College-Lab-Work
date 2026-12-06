@@ -17,7 +17,7 @@ Semester 1
 
 Future Semesters
 
-Additional folders will be added as I progress through the academic curriculum.
+### Additional folders will be added as I progress through the academic curriculum.
 ---
 ## Repository Guidelines
 
