@@ -1,4 +1,4 @@
-#College Lab Work
+# College Lab Work
 
 This repository contains laboratory practicals and assignments covered as part of my B.Tech academic curriculum in Computer Science and Engineering (AI & ML).
 
@@ -27,7 +27,7 @@ Repository Guidelines
 
 ---
 
-Progress
+## Current Progress
 
 Currently documenting Semester 1 laboratory work.
 
