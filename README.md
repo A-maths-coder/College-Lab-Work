@@ -13,7 +13,7 @@ This repository focuses exclusively on academic coursework and laboratory work. 
 
 Semester 1
 
-- [C-practicals-sem1](https://github.com/A-maths-coder/College-Lab-Work/tree/main/C-practicals-sem1) – Programs and practical assignments covered during Semester 1.
+- [**C-practicals-sem1**](https://github.com/A-maths-coder/College-Lab-Work/tree/main/C-practicals-sem1) – Programs and practical assignments covered during Semester 1.
 
 Future Semesters
 
