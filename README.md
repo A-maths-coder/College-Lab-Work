@@ -4,11 +4,12 @@ This repository contains laboratory practicals and assignments covered as part o
 
 The purpose of this repository is to maintain an organized record of the practical work prescribed by my college curriculum throughout the eight semesters.
 
-Note: This repository focuses exclusively on academic coursework and laboratory work. Personal projects, independent learning and other self-initiated work are maintained separately.
+### Note:  
+This repository focuses exclusively on academic coursework and laboratory work. Personal projects, independent learning and other self-initiated work are maintained separately.
 
 ---
 
-Repository Structure
+## Repository Structure
 
 Semester 1
 
@@ -17,8 +18,8 @@ Semester 1
 Future Semesters
 
 Additional folders will be added as I progress through the academic curriculum.
-
-Repository Guidelines
+---
+## Repository Guidelines
 
 - Work is organized semester-wise.
 - Each subject has its own folder where required.
