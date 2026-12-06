@@ -1,4 +1,4 @@
-# C-programming-lab-sem1
+# C-practicals-lab-sem1
 Programs coded in C language in college lab
 
 ## List of practicals 
