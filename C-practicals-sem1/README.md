@@ -20,14 +20,14 @@ Programs coded in C language in college lab
 6. Write a C program to find area and perimeter of the rectangle and square whose dimeansions are given by the user
    [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_06.c)
 
-7. Write a C program to calculate simple interest and compound interest by taking principal , rate and time values from user
+7. Write a C program to calculate simple interest and compound interest by taking principal , rate and time values from user[View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_07.c)
 
 8. Write a C program to swap 2 variables
-   - using third variable
-   - without using third variable
+   - using third variable[View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_08(1).c)
+   - without using third variable[View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_08(2).c)
    
-9. Write a C program to convert temperature in Fahrenheit to Celsius
+9. Write a C program to convert temperature in Fahrenheit to Celsius[View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_09.c)
    
-10. Write a C program to find square and cube of a number
+10. Write a C program to find square and cube of a number[View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_10.c)
 
  
