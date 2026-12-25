@@ -34,9 +34,12 @@ Programs coded in C language in college lab
    
 10. Write a C program to find square and cube of a number
      [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_10.c)
-11. Write a C program to check if a number given by the user is even or odd
+
+12. Write a C program to check if a number given by the user is even or odd
      [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_11.c)
-12. Write a C program to check if a person is eligible to vote or not by taking his/her age in input 
+
+    
+14. Write a C program to check if a person is eligible to vote or not by taking his/her age in input 
      [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_12.c)
-13. Write a C program to use relational operators
+15. Write a C program to use relational operators
     [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_13.c)
