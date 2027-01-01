@@ -52,3 +52,22 @@ Programs coded in C language in college lab
 
 16. Write a C program to find the largest of three numbers
    [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_16.c)
+
+
+17. Write a C program to check whether a year is a leap year
+   [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_17.c)
+
+18. Create a simple calculator using switch
+   [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_18.c)
+
+19. Display the day of the week using switch
+  [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_19.c)
+
+20. Print numbers from 1 to N
+  [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_20.c)
+
+21. Print all even numbers from 1 to N
+  [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_21.c)
+
+22. Find sum of first N natural numbers
+  [View Code](https://github.com/A-maths-coder/College-Lab-Work/blob/main/C-practicals-sem1/practical_22.c)
