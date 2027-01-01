@@ -12,7 +12,7 @@ switch(op){
     case '*':
     printf("Product : %d",a*b); break;
     case '/':
-    if(b!=0) printf("Quotient : %.2f",(float)a/b);
+    if(b!=0) printf("Quotient : %.2f",(float)a/b);   // here "(float)a" converts "a" from int to float
     else printf("Division by zero is not possible");
     break;
     default :
